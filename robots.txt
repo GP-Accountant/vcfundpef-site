@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /columns/_template.html
+Disallow: /thanks.html
 
 Sitemap: https://SITE_URL_PLACEHOLDER/sitemap.xml

@@ -14,6 +14,6 @@ GitHub Pages로 게시되는 정적 사이트입니다.
 ## 공개 전 바꿔야 할 값
 
 - `SITE_URL_PLACEHOLDER` → 실제 도메인 (예: `vc.samdoacc.com`). 모든 파일에서 일괄 변경.
-- `FORMSPREE_FORM_ID` (`index.html`) → Formspree에서 만든 폼 ID.
+- 상담 문의 폼은 FormSubmit으로 gskim@samdoacc.com에 전달됩니다. 도메인을 바꾸면 `index.html`의 `_next` 주소(thanks.html)도 새 도메인으로 바꿉니다.
 - `privacy.html`의 대괄호 항목: 위탁 업체명, 국외 이전, 개인정보 보호책임자, 시행일.
 - 커스텀 도메인 연결 시 저장소 루트에 `CNAME` 파일(도메인 한 줄)을 추가.
