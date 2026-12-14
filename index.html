@@ -233,7 +233,7 @@ input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
 <p style="margin: 0; font-size: 14px; letter-spacing: 3px; color: #2F5D9F; font-weight: 700">CONTACT</p>
 <h2 style="margin: 0; font-size: 32px; font-weight: 900">상담 문의</h2>
 </div>
-<form action="https://formsubmit.co/ssinze@gmail.com" method="POST" style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<form id="contact-form" action="https://formspree.io/f/xvkravnk" method="POST" style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">담당자 연락처 또는 e-mail<input type="text" name="contact" required autocomplete="email" style="height: 48px; border: 1px solid #C4CFDF; border-radius: 4px; padding: 0 14px; font-size: 15px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 500">문의 내용<textarea name="message" rows="5" required style="border: 1px solid #C4CFDF; border-radius: 4px; padding: 12px 14px; font-size: 15px; font-family: inherit"></textarea></label>
 <div style="background: #F3F6FA; border-radius: 4px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
@@ -242,9 +242,8 @@ input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
 </div>
 <button type="submit" style="align-self: flex-start; background: #0B1F3F; color: #FFFFFF; border: 0; padding: 16px 32px; font-size: 16px; font-weight: 700; border-radius: 4px; font-family: inherit">문의 보내기</button>
 <input type="hidden" name="_subject" value="[홈페이지] 상담 문의">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://gp-accountant.github.io/vcfundpef-site/thanks.html">
-<input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="text" name="_gotcha" style="display: none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p id="form-error" role="alert" style="display: none; margin: 0; font-size: 14px; color: #B42318">전송에 실패했습니다. 잠시 후 다시 시도해 주세요.</p>
 </form>
 </section>
 
@@ -271,5 +270,18 @@ input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
 </footer>
 
 </div>
+<script>
+(function(){
+  var f=document.getElementById('contact-form'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button[type=submit]'), err=document.getElementById('form-error');
+    b.disabled=true; b.textContent='보내는 중...'; err.style.display='none';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(r.ok){ window.location.href='thanks.html'; } else { throw new Error(); } })
+      .catch(function(){ err.style.display='block'; b.disabled=false; b.textContent='문의 보내기'; });
+  });
+})();
+</script>
 </body>
 </html>
