@@ -34,7 +34,7 @@
 - `index.html`의 `<!-- LATEST-COLUMNS:START -->` ~ `END` 사이: 새 카드를 맨 위에 넣고 **최근 3개만** 남깁니다. 링크는 `columns/<SLUG>.html`.
 - `columns/index.html`의 `<!-- COLUMN-LIST:START -->` ~ `END` 사이: 새 카드를 맨 위에 넣고 **모두 유지**합니다. 링크는 `<SLUG>.html`.
 - 두 곳 모두 "첫 칼럼을 준비하고 있습니다." 안내 칸이 있으면 지웁니다.
-- `sitemap.xml`의 `<!-- COLUMN-URLS:START -->` 바로 아래에 `<url><loc>https://SITE_URL_PLACEHOLDER/columns/<SLUG>.html</loc><lastmod><DATE></lastmod></url>` 한 줄을 추가합니다. (도메인이 정해지면 `SITE_URL_PLACEHOLDER`는 실제 도메인으로 바뀌어 있습니다. 파일에 적힌 도메인을 그대로 따릅니다.)
+- `sitemap.xml`의 `<!-- COLUMN-URLS:START -->` 바로 아래에 `<url><loc>https://fundcpa.co.kr/columns/<SLUG>.html</loc><lastmod><DATE></lastmod></url>` 한 줄을 추가합니다.
 
 ## 3. 올리기
 
