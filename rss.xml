@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>VC·FUND·PEF 사업부 칼럼</title>
+<link>https://fundcpa.co.kr/columns/</link>
+<atom:link href="https://fundcpa.co.kr/rss.xml" rel="self" type="application/rss+xml" />
+<description>벤처투자 법령 개정, 투자조합·PEF 회계·세무 이슈를 정리한 칼럼</description>
+<language>ko-kr</language>
+<!-- RSS-ITEMS:START -->
+<item>
+<title>2027년 3월 30일부터 달라지는 벤처투자계약 — 조기상환·리픽싱 조항, 연말에 미리 점검하세요</title>
+<link>https://fundcpa.co.kr/columns/2026-12-14-venture-investment-act-contract-terms.html</link>
+<guid isPermaLink="true">https://fundcpa.co.kr/columns/2026-12-14-venture-investment-act-contract-terms.html</guid>
+<category>VC</category>
+<description>2026년 9월 29일 공포된 개정 벤처투자법(법률 제22034호)이 2027년 3월 30일부터 시행됩니다. 벤처투자조합 GP가 피투자기업과 맺는 계약 중 부당한 조기상환 강제나 과도한 리픽싱 조건은 그 부분이 무효가 되고, GP는 등록취소 등 행정처분 대상이 됩니다. 2027년 투자계약서 양식을 다시 볼 시점입니다.</description>
+<pubDate>Mon, 14 Dec 2026 07:30:00 +0900</pubDate>
+</item>
+<item>
+<title>12월 결산 PEF라면 지금 점검할 동업기업 과세특례 '배분' 실무</title>
+<link>https://fundcpa.co.kr/columns/2026-12-10-pef-partnership-taxation-allocation.html</link>
+<guid isPermaLink="true">https://fundcpa.co.kr/columns/2026-12-10-pef-partnership-taxation-allocation.html</guid>
+<category>PEF</category>
+<description>동업기업 과세특례를 적용받는 기관전용 PEF는 현금 분배와 관계없이 과세연도 종료일에 소득을 사원에게 배분하고, 12월 결산이라면 2027년 3월 15일까지 배분명세를 신고해야 합니다. 손익배분비율 신고, 성과보수와 관리보수의 구분, 중간 분배의 세무상 의미 등 연말에 자주 놓치는 쟁점을 정리했습니다.</description>
+<pubDate>Thu, 10 Dec 2026 07:30:00 +0900</pubDate>
+</item>
+<item>
+<title>연말 벤처투자 소득공제, 2026년 국세청 해석과 심판례로 짚어 본 5가지 체크포인트</title>
+<link>https://fundcpa.co.kr/columns/2026-12-07-venture-investment-income-deduction.html</link>
+<guid isPermaLink="true">https://fundcpa.co.kr/columns/2026-12-07-venture-investment-income-deduction.html</guid>
+<category>FUND(투자조합)</category>
+<description>12월에는 개인투자조합 출자와 벤처기업 직접투자에 대한 소득공제 문의가 몰립니다. 올해 국세청 해석과 조세심판원 결정을 보면 공제시기 변경, 공제액 계산, 3년 내 회수 추징 판단이 한층 구체화됐습니다. 운용사와 투자자가 연말 전에 함께 점검할 사항을 정리했습니다.</description>
+<pubDate>Mon, 07 Dec 2026 07:30:00 +0900</pubDate>
+</item>
+<!-- RSS-ITEMS:END -->
+</channel>
+</rss>

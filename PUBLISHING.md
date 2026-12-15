@@ -35,6 +35,7 @@
 - `columns/index.html`의 `<!-- COLUMN-LIST:START -->` ~ `END` 사이: 새 카드를 맨 위에 넣고 **모두 유지**합니다. 링크는 `<SLUG>.html`.
 - 두 곳 모두 "첫 칼럼을 준비하고 있습니다." 안내 칸이 있으면 지웁니다.
 - `sitemap.xml`의 `<!-- COLUMN-URLS:START -->` 바로 아래에 `<url><loc>https://fundcpa.co.kr/columns/<SLUG>.html</loc><lastmod><DATE></lastmod></url>` 한 줄을 추가합니다.
+- `rss.xml`의 `<!-- RSS-ITEMS:START -->` 바로 아래에 새 `<item>`을 맨 위로 추가합니다. 기존 항목과 같은 형식으로 `<title>`, `<link>`·`<guid isPermaLink="true">`(칼럼 전체 주소), `<category>`, `<description>`(요약), `<pubDate>`(RFC 822 형식, 예: `Wed, 16 Dec 2026 07:30:00 +0900`)를 씁니다. 제목·요약의 `&`, `<`, `>`는 `&amp;`, `&lt;`, `&gt;`로 바꿉니다. 항목은 최근 20개까지만 남깁니다.
 
 ## 3. 올리기
 
