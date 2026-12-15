@@ -20,7 +20,13 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;color:#13233F;back
 a{color:#13233F;text-decoration:none}a:hover{color:#2F5D9F}
 *{box-sizing:border-box}
 input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
-@media (max-width:640px){h1{font-size:38px!important} h2{font-size:28px!important} section{padding-top:72px!important;padding-bottom:72px!important}}
+h1,h2,h3{word-break:keep-all}
+@media (max-width:640px){h1{font-size:38px!important} h2{font-size:28px!important} section{padding-top:72px!important;padding-bottom:72px!important}
+#top{padding-top:0!important;padding-bottom:0!important}
+.hero-inner{padding:44px 24px 52px!important;gap:20px!important}
+.hero-inner p{font-size:17px!important;word-break:keep-all}
+.hero-inner p:first-child{font-size:12px!important;letter-spacing:2px!important}}
+@media (max-width:640px){header>div{padding:16px 24px!important;gap:12px!important} header nav{gap:18px!important;font-size:14px!important}}
 </style>
 </head>
 <body>
@@ -44,7 +50,7 @@ input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
 </header>
 
 <section id="top" style="background: #0B1F3F; color: #FFFFFF; border-top: 1px solid #22385C">
-<div style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 128px; display: flex; flex-direction: column; gap: 28px">
+<div class="hero-inner" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 128px; display: flex; flex-direction: column; gap: 28px">
 <p style="margin: 0; font-size: 14px; letter-spacing: 4px; color: #B9C7DD">VC · FUND · PEF DIVISION</p>
 <h1 style="margin: 0; font-size: 56px; line-height: 1.25; font-weight: 900; max-width: 900px">VC·FUND·PEF 사업부</h1>
 <p style="margin: 0; font-size: 19px; line-height: 1.7; color: #D5DEEC; max-width: 720px">VC·FUND(투자조합)·PEF의 회계감사와 세무자문까지.<br>투자 구조를 이해하는 전문가가 처음부터 끝까지 함께합니다.</p>
