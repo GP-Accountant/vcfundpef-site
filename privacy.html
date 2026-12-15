@@ -20,8 +20,23 @@ body{margin:0;font-family:'Noto Sans KR',system-ui,sans-serif;color:#13233F;back
 a{color:#13233F;text-decoration:none}a:hover{color:#2F5D9F}
 *{box-sizing:border-box}
 input:focus,textarea:focus{outline:2px solid #2F5D9F;outline-offset:1px}
-@media (max-width:640px){h1{font-size:38px!important} h2{font-size:28px!important} section{padding-top:72px!important;padding-bottom:72px!important}}
+@media (max-width:640px){h1{font-size:38px!important} h2{font-size:28px!important}}
 @media (max-width:640px){header>div{padding:16px 24px!important;gap:12px!important} header nav{gap:18px!important;font-size:14px!important}}
+@media (max-width:640px){
+section[style*="max-width: 1200px"],section > div[style*="max-width: 1200px"]{padding:48px 20px!important}
+main{padding:40px 20px 64px!important;gap:24px!important}
+p,li{line-height:1.7!important;word-break:keep-all}
+ul{line-height:1.7!important}
+[style*="gap: 48px"]{gap:24px!important}
+[style*="gap: 64px"],[style*="gap: 56px"],[style*="gap: 40px"]{gap:20px!important}
+[style*="padding: 36px 32px"]{padding:22px 20px!important;gap:10px!important}
+[style*="padding: 44px 40px"]{padding:26px 20px!important;gap:20px!important}
+[style*="padding: 24px 28px"]{padding:16px 18px!important}
+[style*="padding: 28px; display: flex"]{padding:20px!important;gap:8px!important}
+.column-body{line-height:1.8!important}
+.column-body h2{margin-top:28px!important}
+#top .hero-inner{padding:44px 20px 52px!important;gap:20px!important}
+}
 </style>
 </head>
 <body>
